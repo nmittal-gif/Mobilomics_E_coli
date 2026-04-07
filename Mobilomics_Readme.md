@@ -120,3 +120,7 @@ This pipeline performs comprehensive mobilome analysis, including genome process
     - `seaborn`
     - `networkx`
     - `scipy`
+
+## 👩‍💻Author
+
+Neha Mittal
