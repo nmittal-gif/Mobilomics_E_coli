@@ -628,17 +628,17 @@ def generate_genomic_convergence_figure(base_dir, gtri_path, vir_path, output_di
         if row["mobility"] == "conjugative":
             ax.plot(px + 1.5*np.cos(np.linspace(3,4.5,50)), py + 1.5*np.sin(np.linspace(3,4.5,50)), color="#f39c12", lw=7)
 
-        plasmid_short = ", ".join(str(row["plasmid"]).split(",")[:2])
-        info = (f"Plasmid Type: {plasmid_short}\n"
-                f"AMR Genes: {row['amr']}\n"
-                f"Mobility (tra): {'Present' if row['mobility']=='conjugative' else 'Absent'}")
-        if row["distance"] is not None and not pd.isna(row["distance"]):
-            info += f"\nDist. to IS: {row['distance']} kb"
-        else:
-            info += "\nDist. to IS: None Detected"
+        # plasmid_short = ", ".join(str(row["plasmid"]).split(",")[:2])
+        # info = (f"Plasmid Type: {plasmid_short}\n"
+        #         f"AMR Genes: {row['amr']}\n"
+        #         f"Mobility (tra): {'Present' if row['mobility']=='conjugative' else 'Absent'}")
+        # if row["distance"] is not None and not pd.isna(row["distance"]):
+        #     info += f"\nDist. to IS: {row['distance']} kb"
+        # else:
+        #     info += "\nDist. to IS: None Detected"
         
-        ax.text(cx, cy - 3.8, info, ha='center', fontsize=12, weight='bold',
-                bbox=dict(facecolor="#f8f9fa", edgecolor="#5d6d7e", boxstyle="round,pad=0.7", linewidth=1.8))
+        # ax.text(cx, cy - 3.8, info, ha='center', fontsize=12, weight='bold',
+        #         bbox=dict(facecolor="#f8f9fa", edgecolor="#5d6d7e", boxstyle="round,pad=0.7", linewidth=1.8))
 
         if not is_baseline:
             arrow = patches.FancyArrowPatch((cx - 0.5, cy + 0.2), (px - 0.6, py + 1.2),
